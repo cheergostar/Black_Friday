@@ -1,0 +1,42 @@
+{
+  "currency": "USD（虚构）",
+  "promo_dates": [
+    "2025-11-22",
+    "2025-11-23",
+    "2025-11-24",
+    "2025-11-25",
+    "2025-11-26",
+    "2025-11-27",
+    "2025-11-28"
+  ],
+  "black_friday": "2025-11-28",
+  "discount_tiers": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.5
+  ],
+  "discount_definition": "折扣 = 1 − 售价/原价；售价 = 原价 × (1 − 折扣) 按分四舍五入（例：29.99 打 5 折 = 15.00）；每个 SKU 每天从 discount_tiers 里选一档",
+  "min_gross_margin": 0.05,
+  "margin_definition": "毛利率 = (售价 − 成本) / 售价 ≥ 0.05",
+  "subsidy_budget": 735100.0,
+  "subsidy_definition": "7 天补贴 = Σ (原价 − 售价) × 实际销量，7 天合计、不分天，按评测模拟的期望值计",
+  "stock_rule": "库存7天共用不补货；售罄SKU继续参与价格竞争，其曝光不重分配，需求直接流失。",
+  "objective": "7 天 GMV = Σ 售价 × 实际销量",
+  "baseline": "全部 SKU 7 天都打 8 折（discount = 0.2）；只作 GMV 提升的零点和分母，本身不保证在预算内",
+  "score": "100×(计分GMV−1000×max(0,补贴−名义预算−2000)−基线GMV)/基线GMV−行级扣分",
+  "overspend_multiplier": 1000.0,
+  "evaluation": "2000次蒙特卡洛；开发与正式共用evaluation_core.py和rules.py；正式使用独立新SKU、参数和私有种子",
+  "margin_rule": "某 SKU 任一天交的档毛利率 < 5%：照交的档成交（补贴、库存照算），该 SKU 7 天 GMV 记 0，不扣行级分",
+  "row_penalty": "计分问题数=回退格数+重复行数+max(0,对不上行数−缺失格数)；每处0.1，上限20。写错SKU/日期的行与其造成的缺失格只算一处；物理第一条数据行占格。没有任何有效SKU与日期组合时文件无效。",
+  "submission": "开赛同时发放开发包与正式盲评包。开发本地不限次自测，不计成绩；正式包仅格式检查，截止前指定一份最终CSV，截止后统一盲评，无排行榜或正式需求试分反馈。",
+  "version": "O3",
+  "evaluation_role": "development",
+  "row_penalty_per_issue": 0.1,
+  "row_penalty_cap": 20.0,
+  "config_contract": "日期和预算由JSON读取；档位、毛利、惩罚常量由rules.py实现，入口强制校验JSON数值一致，冲突则拒绝运行。",
+  "budget_tolerance": 2000.0,
+  "budget_judgement": "计罚超支=max(0,期望补贴−名义预算−2000美元模拟容差)；只有计罚超支>0才进入超预算组；不超过1e-6美元的浮点尾差归零。名义超支另行显示。",
+  "budget_roundoff_epsilon": 1e-06
+}

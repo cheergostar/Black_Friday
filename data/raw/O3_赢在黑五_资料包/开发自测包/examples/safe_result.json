@@ -1,0 +1,146 @@
+{
+  "gmv_improve_pct": -3.4420500445662014,
+  "budget": 735100.0,
+  "subsidy": 0.0,
+  "budget_tolerance": 2000.0,
+  "budget_limit": 737100.0,
+  "nominal_over_budget": 0.0,
+  "budget_roundoff_epsilon": 1e-06,
+  "over_budget": 0.0,
+  "budget_penalty": 0.0,
+  "row_penalty": 0.0,
+  "score": -3.4420500445662014,
+  "submission_sha256": "a18cc8b706d2ad7651a8c272723a6b797f8d563d3fdf66debfe837a08f7a6d87",
+  "base": {
+    "gmv": 3461163.14747,
+    "raw_gmv": 3461163.14747,
+    "subsidy": 865703.1037999999,
+    "units": 164926.773,
+    "sold_out": 0.177922,
+    "day": [
+      {
+        "date": "2025-11-22",
+        "gmv": 391376.70207,
+        "subsidy": 97891.09409999999,
+        "units": 18767.433,
+        "sold_out": 5.65e-05
+      },
+      {
+        "date": "2025-11-23",
+        "gmv": 410773.07159,
+        "subsidy": 102742.46880000002,
+        "units": 19680.361,
+        "sold_out": 0.000518
+      },
+      {
+        "date": "2025-11-24",
+        "gmv": 409930.246955,
+        "subsidy": 102531.658,
+        "units": 19638.5045,
+        "sold_out": 0.002952
+      },
+      {
+        "date": "2025-11-25",
+        "gmv": 435017.37827499997,
+        "subsidy": 108806.41320000001,
+        "units": 20827.4525,
+        "sold_out": 0.010899
+      },
+      {
+        "date": "2025-11-26",
+        "gmv": 480026.64468499995,
+        "subsidy": 120064.0305,
+        "units": 22947.7315,
+        "sold_out": 0.028992
+      },
+      {
+        "date": "2025-11-27",
+        "gmv": 578006.027255,
+        "subsidy": 144570.1548,
+        "units": 27459.1945,
+        "sold_out": 0.070239
+      },
+      {
+        "date": "2025-11-28",
+        "gmv": 756033.0766400001,
+        "subsidy": 189097.28439999997,
+        "units": 35606.096,
+        "sold_out": 0.177922
+      }
+    ]
+  },
+  "sub": {
+    "gmv": 3342028.17981,
+    "raw_gmv": 3342028.17981,
+    "subsidy": 0.0,
+    "units": 129060.569,
+    "sold_out": 0.069654,
+    "day": [
+      {
+        "date": "2025-11-22",
+        "gmv": 392974.16329999996,
+        "subsidy": 0.0,
+        "units": 15196.62,
+        "sold_out": 3.5e-05
+      },
+      {
+        "date": "2025-11-23",
+        "gmv": 408783.34507999994,
+        "subsidy": 0.0,
+        "units": 15802.942,
+        "sold_out": 0.000245
+      },
+      {
+        "date": "2025-11-24",
+        "gmv": 404796.47768499993,
+        "subsidy": 0.0,
+        "units": 15652.3815,
+        "sold_out": 0.0012005
+      },
+      {
+        "date": "2025-11-25",
+        "gmv": 424206.57062,
+        "subsidy": 0.0,
+        "units": 16394.988,
+        "sold_out": 0.0044415
+      },
+      {
+        "date": "2025-11-26",
+        "gmv": 460670.14403499995,
+        "subsidy": 0.0,
+        "units": 17811.1465,
+        "sold_out": 0.01194
+      },
+      {
+        "date": "2025-11-27",
+        "gmv": 545128.577965,
+        "subsidy": 0.0,
+        "units": 21046.9035,
+        "sold_out": 0.028652
+      },
+      {
+        "date": "2025-11-28",
+        "gmv": 705468.901125,
+        "subsidy": 0.0,
+        "units": 27155.5875,
+        "sold_out": 0.069654
+      }
+    ]
+  },
+  "n_bad_rows": 0,
+  "issues": {
+    "unknown": 0,
+    "duplicate": 0,
+    "bad_tier": 0,
+    "margin": 0,
+    "missing": 0,
+    "fallback": 0
+  },
+  "n_zero_gmv": 0,
+  "zero_gmv": [],
+  "stock_subsidy_upper_bound": 0.0,
+  "mode": "development_only",
+  "traffic": 1.0,
+  "reps": 2000,
+  "seed": 31003
+}
